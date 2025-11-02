@@ -1,0 +1,6 @@
+Codebase is in GitHub
+We have to deploy in AWS Elastic Beanstalk
+Connect Codebase with AWS using Code pipeline available in AWS
+
+1. Create configuration file named .ebextensions
+2. 
