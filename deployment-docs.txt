@@ -3,4 +3,7 @@ We have to deploy in AWS Elastic Beanstalk
 Connect Codebase with AWS using Code pipeline available in AWS
 
 1. Create configuration file named .ebextensions
-2. 
+2. In AWS account navigate to Elastic Beanstalk
+3. Create an application
+4. Navigate to Code pipeline
+5. Connect with GitHub
